@@ -91,6 +91,18 @@
             color: #ffffff;
         }
 
+         .secaoHero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .listaCategorias {
+            display: block;
+            justify-content: center;
+            align-items: center;
+        }
+
         .container {
             padding: 4rem 5%;
         }
@@ -154,6 +166,15 @@
             color: #ffffff;
         }
 
+        .tabelaCursos{
+            background-color: #d0d4e5;
+            border-radius: 8px;
+            padding: 1.5rem;
+            width: 600px;
+            box-shadow: 0 10px rgba(0, 0, 0, 0.1);
+            text-align:     ;
+        }
+
     </style>
 
 </head>
@@ -170,7 +191,7 @@
             <a href="#categorias" class="class=" linkNav>Categorias</a>
           </li>
           <li>
-            <a href="#produtos" class="class=" linkNav>Nossos Produtos e Preço dos Produtos</a>
+            <a href="#produtos" class="class=" linkNav>Produtos</a>
           </li>
           <li>
             <a href="#cursos" class="class=" linkNav>Cursos</a>
@@ -185,15 +206,16 @@
         <!--O Conteudo principal-->
 
     <main>
-        <section id="hero" class="secaoHero" 
-        style="background-color: #eceff1; text-align: center; padding: 5rem 2rem; border-bottom: 4px solid #080808; "></section>
-            <h2 class="tituloSecao">Nossa Categorias de Produtos</h2>
-            <ul class="listaCategorias" style="text-align: left; display: inline-block; margin-top: 1rem;">
-                <li style="margin-bottom: 0.5rem;"> ✅ Placas Microcontroladoras</li>
-                <li style="margin-bottom: 0.5rem;"> ✅ Sensores</li>
-                <li style="margin-bottom: 0.5rem;"> ✅ Motores e Servos</li>
-                <li style="margin-bottom: 0.5rem;"> ✅ Estrutura de Montagem</li>
-            </ul>
+        <section id="hero" class="secaoHero">
+            <div style="padding: 20px 0 20px 0 ;">
+                <h2 class="tituloSecao">Nossa Categorias de Produtos</h2>
+                <ul class="listaCategorias" style="text-align: center;">
+                    <li style="margin-bottom: 0.5rem;"> ✅ Sensores</li>
+                    <li style="margin-bottom: 0.5rem;"> ✅ Motores e Servos</li>
+                    <li style="margin-bottom: 0.5rem;"> ✅ Estrutura de Montagem</li>
+                    <li style="margin-bottom: 0.5rem;"> ✅ Placas Microcontroladoras</li>
+                </ul>
+            </div>
         </section>
 
         <section id="produtos" class="container" style="background-color: #eeeeee;" > 
@@ -256,17 +278,19 @@
         </div>
 
             </section>
-<div>
-        <!--Cursos e Oficinas-->
-        <section id="cursos">
-            <h2>Oficinas Presenciais</h2>
-            <table border="1">
-        <thead>
+            <div>
+                <!--Cursos e Oficinas-->
+                <section id="Cursos" class="tabelaCursos" >
+                    <h2 class="tituloSecao"> Oficinas Presenciais</h2>
+                    <table border="1">
+        <thead >
             <tr>
                 <th>Cursos</th>
                 <th>Duraçao</th>
                 <th>Valor</th>
             </tr>
+        </thead>
+        <tbody>
             <tr>
                 <th>Ciência da Computação</th>
                 <th>5 Horas</th>
@@ -283,36 +307,68 @@
                 <th>5 Horas</th>
                 <th>100,00</th>
             </tr>
-        </thead>
+        </tbody>
+                    </table>
         </div>
-        
-        </section>
-    </main>
-<div>
-        <div>
-        <h3 style="border-bottom: 2px solid #d32f2f;padding-bottom: 0.5rem; display: inline-block; ">Siga-Nos</h3>
-                <a href="">
-                <img src="instagram.png" alt="instagram"
-                width="50"
-        height="50"> 
-                </a>
-                <a href="">
-                <img src="youtube.png" alt="Youtube"
-                width="50"
-        height="50"> 
-                </a>
-                <a href="">
-                <img src="facebook.png" alt="Fecebook"
-                width="50"
-        height="50"> 
-                </a>
-                <div style="width: 100%; text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #333333;">
+    </section>
+</main>
+<br>
+        <footer id="footer" class="rodape">
+        <div style="flex: 1; min-width: 250px;">
+
+                <h2 class="titulo">RoboMaker</h2>
+
+            <p>Desde 2026 ajudando pessoas a contruir e programar.</p>
             </div>
 
+            <div>
+            <nav style="flex: 1; min-width: 150px; ">
+            <h3 style="border-bottom: 2px solid #d32f2f;padding-bottom: 0.5rem; display: inline-block; "></h3>
+
+            <nav style="flex: 1; min-width: 150px;">
+            <h3 style="border-bottom: 2px solid #d32f2f;padding-bottom: 0.5rem; display: inline-block; ">Insformações</h3>
+            <ul style="margin-top: 1rem; line-height: 2; ">
+                <li>
+                    <a href="#" class="linkNav">Termos de Uso</a>
+                </li>
+                <li>
+                    <a href="#" class="linkNav">Politica de Privacidade</a>
+                </li>
+                <li>
+                    <a href="#" class="linkNav">Trocas e devoluçoes</a>
+                </li>
+            </ul>
+        </nav>
+        </div>
+
+        <div style="flex: 1; min-width: 250;">
+            <h3 style="border-bottom: 2px solid #d32f2f;padding-bottom: 0.5rem; display: inline-block; ">Siga-Nos</h3>
+            <div style="display: flex; gap: 20px;">
+                <a href="instagram.com">
+                    <img src="instagram.png" alt="instagram" width="30"/>
+                </a>
+                <a href="youtube.com">
+                    <img src="youtube.png" alt="Youtube" width="30"/>
+                </a>
+                <a href="fecebook.com">
+                    <img src="facebook.png" alt="Fecebook" width="30"/>
+                </a>
+                </div>
+
+                <div>
+            <input type="email" name="email" id="email" placecholder="digite seu E-mail" style="margin-top: 0; border-radius: 4px 0 0 4px; padding: 0.8rem; outline: nome; width: 70%;"/> 
+            <button sype="submit" class="botaoPrincipal" style="margin-top: 0; border-radius: 0 4px 4px 0; border: none pointer;">Assinar</button>
+            </div>
+
+<div style="width: 100%; text-align: center; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #333333;">
+    <p>
+    Copyright &copy; 2026 compaso musical - todos os direitos reservados. site desenvolvidos por Rafael Pacifico.
+    </p>
+</div>
+
         </footer>
-        <p>
-            Copyright &copy; 2026 RoboMaker Kits Educacionais - todos os direitos reservados. site desenvolvidos por Rafael Pacifico.
-        </p>
-        
     </body>
 </html>
+
+
+

@@ -72,12 +72,12 @@
         }
 
         .linkNav:hover {
-            color: #d32f2f;
+            color: #a397ef;
         }
 
         .botaoPrincipal {
             display: inline-block;
-            background-color: #d32f2f;
+            background-color: #a397ef;
             color: #ffffff;
             padding: 0.8rem 1.5rem;
             border-radius: 4px;
@@ -87,7 +87,7 @@
         }
 
         .botaoPrincipal:hover {
-            background-color: #b71b1b;
+            background-color: #a397ef;
             color: #ffffff;
         }
 
@@ -167,12 +167,22 @@
         }
 
         .tabelaCursos{
-            background-color: #d0d4e5;
-            border-radius: 8px;
-            padding: 1.5rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2.5rem 0 2.5rem 0;
+        }
+
+        .tabelaOficinas {
+            display: block;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
             width: 600px;
-            box-shadow: 0 10px rgba(0, 0, 0, 0.1);
-            text-align:     ;
+            background-color: #dcdce9;
+
         }
 
     </style>
@@ -188,16 +198,16 @@
       <nav id="nav">
         <ul class="listaNavegacao">
           <li>
-            <a href="#categorias" class="class=" linkNav>Categorias</a>
+            <a href="#Categorias" class="class=" linkNav>Categorias</a>
           </li>
           <li>
             <a href="#produtos" class="class=" linkNav>Produtos</a>
           </li>
           <li>
-            <a href="#cursos" class="class=" linkNav>Cursos</a>
+            <a href="#Cursos" class="class=" linkNav>Cursos</a>
           </li>
           <li>
-            <a href="#cadastro.html" class="class=" linkNav>Cadrasto</a>
+            <a href="cadastro.html" class="class=" linkNav>Cadastro</a>
           </li>
         </ul>
       </nav>
@@ -206,7 +216,7 @@
         <!--O Conteudo principal-->
 
     <main>
-        <section id="hero" class="secaoHero">
+        <section id="Categorias" >
             <div style="padding: 20px 0 20px 0 ;">
                 <h2 class="tituloSecao">Nossa Categorias de Produtos</h2>
                 <ul class="listaCategorias" style="text-align: center;">
@@ -278,13 +288,13 @@
         </div>
 
             </section>
-            <div>
-                <!--Cursos e Oficinas-->
-                <section id="Cursos" class="tabelaCursos" >
+            <!--Cursos e Oficinas-->
+            <section id="Cursos" class="tabelaCursos">
+                    <div class="tabelaOficinas">
                     <h2 class="tituloSecao"> Oficinas Presenciais</h2>
                     <table border="1">
-        <thead >
-            <tr>
+        <thead>
+            <tr >
                 <th>Cursos</th>
                 <th>Duraçao</th>
                 <th>Valor</th>
@@ -323,10 +333,10 @@
 
             <div>
             <nav style="flex: 1; min-width: 150px; ">
-            <h3 style="border-bottom: 2px solid #d32f2f;padding-bottom: 0.5rem; display: inline-block; "></h3>
+            <h3 style="border-bottom: 2px solid #6fe4cb;padding-bottom: 0.5rem; display: inline-block; "></h3>
 
             <nav style="flex: 1; min-width: 150px;">
-            <h3 style="border-bottom: 2px solid #d32f2f;padding-bottom: 0.5rem; display: inline-block; ">Insformações</h3>
+            <h3 style="border-bottom: 2px solid #6fe4cb;padding-bottom: 0.5rem; display: inline-block; ">Insformações</h3>
             <ul style="margin-top: 1rem; line-height: 2; ">
                 <li>
                     <a href="#" class="linkNav">Termos de Uso</a>
@@ -342,7 +352,7 @@
         </div>
 
         <div style="flex: 1; min-width: 250;">
-            <h3 style="border-bottom: 2px solid #d32f2f;padding-bottom: 0.5rem; display: inline-block; ">Siga-Nos</h3>
+            <h3 style="border-bottom: 2px solid #6fe4cb;padding-bottom: 0.5rem; display: inline-block; ">Siga-Nos</h3>
             <div style="display: flex; gap: 20px;">
                 <a href="instagram.com">
                     <img src="instagram.png" alt="instagram" width="30"/>
